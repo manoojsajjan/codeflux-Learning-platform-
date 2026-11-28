@@ -1,0 +1,118 @@
+{
+  "language": "Java",
+  "description": "Java is a powerful, object-oriented, and platform-independent programming language developed by Sun Microsystems. It follows the principle of 'Write Once, Run Anywhere' because Java programs run on the Java Virtual Machine (JVM). Java is widely used in web development, Android app development, enterprise applications, and backend systems. Its strong type system and rich standard library make it suitable for building secure and scalable applications.",
+
+  "topics": [
+
+    {
+      "title": "Introduction to Java",
+      "description": "Java is a compiled and object-oriented programming language. Every Java program starts execution from the main() method. Java code runs inside the JVM, which makes it platform independent.",
+      "example": "public class Main {\n  public static void main(String[] args) {\n    System.out.println(\"Hello, World!\");\n  }\n}",
+      "output": "Hello, World!",
+      "problem": {
+        "question": "Write a Java program to print 'Welcome to Java Programming'.",
+        "expectedOutput": "Welcome to Java Programming"
+      }
+    },
+
+    {
+      "title": "Variables and Data Types",
+      "description": "Variables are used to store data values. Java is a strongly typed language, which means every variable must have a declared data type such as int, double, char, or String.",
+      "example": "public class Main {\n  public static void main(String[] args) {\n    int age = 21;\n    double height = 5.8;\n    String name = \"Rahul\";\n    System.out.println(name + \" \" + age + \" \" + height);\n  }\n}",
+      "output": "Rahul 21 5.8",
+      "problem": {
+        "question": "Declare an integer variable and print its value.",
+        "expectedOutput": "Any integer value"
+      }
+    },
+
+    {
+      "title": "Operators",
+      "description": "Operators are used to perform operations on variables and values. Java supports arithmetic, relational, logical, and assignment operators.",
+      "example": "public class Main {\n  public static void main(String[] args) {\n    int a = 10, b = 5;\n    System.out.println(a + b);\n  }\n}",
+      "output": "15",
+      "problem": {
+        "question": "Write a Java program to multiply two numbers.",
+        "expectedOutput": "Product of two numbers"
+      }
+    },
+
+    {
+      "title": "Conditional Statements",
+      "description": "Conditional statements allow decision-making in programs. Java provides if, if-else, else-if ladder, and switch statements.",
+      "example": "public class Main {\n  public static void main(String[] args) {\n    int num = 10;\n    if(num > 0)\n      System.out.println(\"Positive\");\n    else\n      System.out.println(\"Negative\");\n  }\n}",
+      "output": "Positive",
+      "problem": {
+        "question": "Write a program to check whether a number is even or odd.",
+        "expectedOutput": "Even or Odd"
+      }
+    },
+
+    {
+      "title": "Loops",
+      "description": "Loops are used to execute a block of code multiple times. Java supports for, while, and do-while loops.",
+      "example": "public class Main {\n  public static void main(String[] args) {\n    for(int i = 1; i <= 5; i++) {\n      System.out.print(i + \" \");\n    }\n  }\n}",
+      "output": "1 2 3 4 5",
+      "problem": {
+        "question": "Print numbers from 1 to 10 using a loop.",
+        "expectedOutput": "1 2 3 4 5 6 7 8 9 10"
+      }
+    },
+
+    {
+      "title": "Methods",
+      "description": "Methods are reusable blocks of code that perform a specific task. In Java, methods must be defined inside a class.",
+      "example": "public class Main {\n  static int add(int a, int b) {\n    return a + b;\n  }\n\n  public static void main(String[] args) {\n    System.out.println(add(5, 3));\n  }\n}",
+      "output": "8",
+      "problem": {
+        "question": "Create a method to calculate the square of a number.",
+        "expectedOutput": "Square of given number"
+      }
+    },
+
+    {
+      "title": "Object-Oriented Programming (OOP)",
+      "description": "Java is fully object-oriented. It supports concepts like classes, objects, inheritance, polymorphism, encapsulation, and abstraction.",
+      "example": "class Student {\n  String name = \"Ravi\";\n  int age = 20;\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    Student s = new Student();\n    System.out.println(s.name + \" \" + s.age);\n  }\n}",
+      "output": "Ravi 20",
+      "problem": {
+        "question": "Create a class with two attributes and print them using an object.",
+        "expectedOutput": "Attribute values"
+      }
+    },
+
+    {
+      "title": "Arrays",
+      "description": "Arrays are used to store multiple values of the same data type in a single variable.",
+      "example": "public class Main {\n  public static void main(String[] args) {\n    int[] arr = {1, 2, 3};\n    System.out.println(arr[0]);\n  }\n}",
+      "output": "1",
+      "problem": {
+        "question": "Create an array of 5 integers and print all elements.",
+        "expectedOutput": "5 integer values"
+      }
+    },
+
+    {
+      "title": "Exception Handling",
+      "description": "Exception handling allows handling runtime errors gracefully using try, catch, and finally blocks.",
+      "example": "public class Main {\n  public static void main(String[] args) {\n    try {\n      int result = 10 / 0;\n    } catch (Exception e) {\n      System.out.println(\"Error occurred\");\n    }\n  }\n}",
+      "output": "Error occurred",
+      "problem": {
+        "question": "Write a program to handle division by zero using try-catch.",
+        "expectedOutput": "Handled error message"
+      }
+    },
+
+    {
+      "title": "Collections Framework",
+      "description": "The Java Collections Framework provides classes like ArrayList, HashMap, and HashSet to store and manipulate groups of objects dynamically.",
+      "example": "import java.util.*;\n\npublic class Main {\n  public static void main(String[] args) {\n    ArrayList<String> list = new ArrayList<>();\n    list.add(\"Java\");\n    System.out.println(list.get(0));\n  }\n}",
+      "output": "Java",
+      "problem": {
+        "question": "Create an ArrayList and add three elements to it.",
+        "expectedOutput": "Three elements printed"
+      }
+    }
+
+  ]
+}

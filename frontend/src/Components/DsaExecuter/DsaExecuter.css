@@ -1,0 +1,265 @@
+.executorContainer{
+background:#0f172a;
+color:white;
+min-height:100vh;
+font-family:Segoe UI;
+display:flex;
+flex-direction:column;
+}
+
+/* Header */
+
+.executorHeader{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 25px;
+background:#020617;
+border-bottom:1px solid #1e293b;
+}
+
+.executorHeader h2{
+color:#38bdf8;
+}
+
+.controls{
+display:flex;
+gap:10px;
+}
+
+select{
+background:#020617;
+color:white;
+border:1px solid #334155;
+padding:6px 10px;
+border-radius:6px;
+}
+
+.runBtns{
+background:#22c55e;
+border:none;
+padding:8px 14px;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+}
+
+.submitBtn{
+background:#6366f1;
+border:none;
+padding:8px 14px;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+}
+
+/* Main Layout */
+
+.executorMain{
+display:grid;
+grid-template-columns:40% 60%;
+height:70vh;
+}
+
+/* Problem Panel */
+
+.problemPanel{
+padding:20px;
+border-right:1px solid #1e293b;
+overflow:auto;
+}
+
+.problemPanel h3{
+color:#6366f1;
+margin-bottom:10px;
+}
+
+/* Editor */
+
+.editorPanel{
+padding:15px;
+}
+
+.codeEditor{
+width:100%;
+height:100%;
+background:#020617;
+color:#38bdf8;
+border:none;
+outline:none;
+font-family:monospace;
+font-size:14px;
+padding:15px;
+border-radius:8px;
+}
+
+/* Console */
+
+.consolePanel{
+background:#020617;
+border-top:1px solid #1e293b;
+padding:15px;
+height:150px;
+overflow:auto;
+}
+
+.consolePanel h3{
+color:#22c55e;
+margin-bottom:8px;
+}
+
+.consolePanel pre{
+color:#22c55e;
+}
+
+
+.resultPanel{
+margin-top:20px;
+background:#020617;
+padding:15px;
+border-radius:10px;
+}
+
+.testCase{
+padding:10px;
+margin-top:10px;
+border-radius:8px;
+}
+
+.testCase.Passed{
+background:#14532d;
+color:#4ade80;
+}
+
+.testCase.Failed{
+background:#7f1d1d;
+color:#f87171;
+}
+
+.answerBtn{
+background:#0ea5e9;
+margin-left:10px;
+border:none;
+padding:8px 14px;
+border-radius:6px;
+cursor:pointer;
+font-weight:600;
+}
+
+.answerBox{
+margin-top:15px;
+background:#020617;
+padding:15px;
+border-radius:10px;
+}
+
+.dark{
+background:#020617;
+color:white;
+}
+
+.light{
+background:#f8fafc;
+color:#0f172a;
+}
+
+.codeEditor{
+width:100%;
+height:300px;
+padding:15px;
+border-radius:10px;
+font-family:monospace;
+font-size:14px;
+outline:none;
+border:none;
+}
+
+.dark .codeEditor{
+background:#0f172a;
+color:#22c55e;
+}
+
+.light .codeEditor{
+background:white;
+color:#0f172a;
+border:1px solid #ddd;
+}
+
+.inputBox{
+margin-top:10px;
+}
+
+.inputBox textarea{
+width:100%;
+height:80px;
+padding:10px;
+border-radius:8px;
+background:#020617;
+color:white;
+border:none;
+}
+
+.light .inputBox textarea{
+background:white;
+color:black;
+border:1px solid #ddd;
+}
+
+.controls{
+display:flex;
+gap:10px;
+flex-wrap:wrap;
+}
+
+.runBtns{
+background:#2563eb;
+padding:8px 14px;
+border:none;
+border-radius:8px;
+color:white;
+cursor:pointer;
+}
+
+.submitBtn{
+background:#22c55e;
+padding:8px 14px;
+border:none;
+border-radius:8px;
+color:white;
+cursor:pointer;
+}
+
+.answerBtn{
+background:#f59e0b;
+padding:8px 14px;
+border:none;
+border-radius:8px;
+color:white;
+cursor:pointer;
+}
+
+.themeBtn{
+background:#9333ea;
+padding:8px 14px;
+border:none;
+border-radius:8px;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+opacity:0.9;
+transform:scale(1.05);
+transition:0.2s;
+}
+.consolePanel{
+margin-top:20px;
+background:#020617;
+padding:15px;
+border-radius:10px;
+}
+
+.light .consolePanel{
+background:white;
+border:1px solid #ddd;
+}

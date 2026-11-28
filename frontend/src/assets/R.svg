@@ -1,0 +1,33 @@
+<svg width="240" height="180" viewBox="0 0 240 180" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Ellipse Ring -->
+  <defs>
+    <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9D9D9"/>
+      <stop offset="100%" stop-color="#9E9E9E"/>
+    </linearGradient>
+
+    <linearGradient id="rGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F81BD"/>
+      <stop offset="100%" stop-color="#1F4E8C"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Grey Ring -->
+  <ellipse cx="120" cy="90" rx="100" ry="65"
+           fill="url(#ringGradient)"/>
+
+  <!-- Inner White -->
+  <ellipse cx="120" cy="90" rx="75" ry="45"
+           fill="white"/>
+
+  <!-- Letter R -->
+  <text x="95" y="120"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="110"
+        font-weight="bold"
+        fill="url(#rGradient)">
+    R
+  </text>
+
+</svg>

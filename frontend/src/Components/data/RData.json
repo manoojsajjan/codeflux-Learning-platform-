@@ -1,0 +1,118 @@
+{
+  "language": "R",
+  "description": "R is a powerful programming language designed for statistical computing, data analysis, and data visualization. It is widely used by data scientists, statisticians, and researchers for analyzing large datasets and creating graphical representations. R provides a wide range of built-in statistical functions and packages, making it ideal for data science, machine learning, and research-based projects. It is open-source and supported by a strong global community.",
+
+  "topics": [
+
+    {
+      "title": "Introduction to R",
+      "description": "R is an interpreted programming language mainly used for data analysis and statistics. It provides a simple and expressive syntax for performing mathematical and statistical operations. R programs can be executed in RStudio or other R environments.",
+      "example": "print(\"Hello, World!\")",
+      "output": "Hello, World!",
+      "problem": {
+        "question": "Write an R program to print 'Welcome to R Programming'.",
+        "expectedOutput": "Welcome to R Programming"
+      }
+    },
+
+    {
+      "title": "Variables and Data Types",
+      "description": "Variables in R are used to store data values. R supports different data types such as numeric, character, logical, and complex. Variables can be assigned using the <- operator or = operator.",
+      "example": "name <- \"Rahul\"\nage <- 25\nisStudent <- TRUE\nprint(name)\nprint(age)\nprint(isStudent)",
+      "output": "Rahul\n25\nTRUE",
+      "problem": {
+        "question": "Create a numeric variable and print it.",
+        "expectedOutput": "Any numeric value"
+      }
+    },
+
+    {
+      "title": "Operators",
+      "description": "Operators in R are used to perform mathematical and logical operations. R supports arithmetic operators (+, -, *, /), relational operators (>, <, ==), and logical operators (&, |).",
+      "example": "a <- 10\nb <- 5\nprint(a + b)",
+      "output": "15",
+      "problem": {
+        "question": "Write an R program to subtract two numbers.",
+        "expectedOutput": "Difference of two numbers"
+      }
+    },
+
+    {
+      "title": "Conditional Statements",
+      "description": "Conditional statements allow R programs to make decisions. R provides if, else, and else if statements to execute code based on conditions.",
+      "example": "num <- 4\nif (num %% 2 == 0) {\n  print(\"Even\")\n} else {\n  print(\"Odd\")\n}",
+      "output": "Even",
+      "problem": {
+        "question": "Write a program to check whether a number is positive or negative.",
+        "expectedOutput": "Positive or Negative"
+      }
+    },
+
+    {
+      "title": "Loops",
+      "description": "Loops are used to execute code multiple times. R supports for, while, and repeat loops for iteration.",
+      "example": "for (i in 1:5) {\n  print(i)\n}",
+      "output": "1\n2\n3\n4\n5",
+      "problem": {
+        "question": "Print numbers from 1 to 10 using a loop.",
+        "expectedOutput": "1 to 10 printed"
+      }
+    },
+
+    {
+      "title": "Functions",
+      "description": "Functions in R are reusable blocks of code that perform specific tasks. Functions are created using the function keyword and can take parameters as input.",
+      "example": "add <- function(a, b) {\n  return(a + b)\n}\nprint(add(5, 3))",
+      "output": "8",
+      "problem": {
+        "question": "Create a function to calculate the square of a number.",
+        "expectedOutput": "Square value"
+      }
+    },
+
+    {
+      "title": "Vectors",
+      "description": "Vectors are the basic data structure in R. They store elements of the same data type such as numeric or character values.",
+      "example": "numbers <- c(1, 2, 3, 4, 5)\nprint(numbers)",
+      "output": "1 2 3 4 5",
+      "problem": {
+        "question": "Create a vector of 5 numbers and print it.",
+        "expectedOutput": "5 numbers printed"
+      }
+    },
+
+    {
+      "title": "Data Frames",
+      "description": "Data frames are used to store tabular data in R. They are widely used in data analysis and allow different data types in different columns.",
+      "example": "data <- data.frame(\n  name = c(\"Rahul\", \"Anita\"),\n  age = c(25, 30)\n)\nprint(data)",
+      "output": "Table with names and ages",
+      "problem": {
+        "question": "Create a data frame with two columns and print it.",
+        "expectedOutput": "Table displayed"
+      }
+    },
+
+    {
+      "title": "Data Visualization",
+      "description": "R provides powerful tools for data visualization. Built-in functions like plot(), barplot(), and hist() help create graphical representations of data.",
+      "example": "x <- c(1, 2, 3, 4)\ny <- c(10, 20, 30, 40)\nplot(x, y)",
+      "output": "Graph displayed",
+      "problem": {
+        "question": "Create a simple bar plot using sample data.",
+        "expectedOutput": "Bar graph displayed"
+      }
+    },
+
+    {
+      "title": "Packages and Libraries",
+      "description": "R has thousands of packages that extend its functionality. Popular packages like ggplot2 and dplyr are used for data manipulation and visualization.",
+      "example": "install.packages(\"ggplot2\")\nlibrary(ggplot2)",
+      "output": "Package installed and loaded",
+      "problem": {
+        "question": "Install and load any R package.",
+        "expectedOutput": "Package loaded successfully"
+      }
+    }
+
+  ]
+}

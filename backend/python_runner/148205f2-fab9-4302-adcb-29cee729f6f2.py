@@ -1,0 +1,2 @@
+hellow=input()
+print(hellow)

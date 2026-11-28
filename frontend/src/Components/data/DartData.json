@@ -1,0 +1,118 @@
+{
+  "language": "Dart",
+  "description": "Dart is a modern, object-oriented programming language developed by Google. It is mainly used to build mobile, web, desktop, and backend applications, especially with the Flutter framework. Dart is easy to learn, has a clean syntax similar to Java and JavaScript, and supports both object-oriented and functional programming concepts. It is optimized for building fast and scalable cross-platform applications.",
+
+  "topics": [
+
+    {
+      "title": "Introduction to Dart",
+      "description": "Dart is a compiled language that can run on multiple platforms. It is primarily used with Flutter for building mobile applications. Every Dart program starts execution from the main() function.",
+      "example": "void main() {\n  print(\"Hello, World!\");\n}",
+      "output": "Hello, World!",
+      "problem": {
+        "question": "Write a Dart program to print 'Welcome to Dart Programming'.",
+        "expectedOutput": "Welcome to Dart Programming"
+      }
+    },
+
+    {
+      "title": "Variables and Data Types",
+      "description": "Variables are used to store data values. Dart supports data types such as int, double, String, bool, and dynamic. Dart is strongly typed, but you can also use the 'var' keyword for type inference.",
+      "example": "void main() {\n  int age = 21;\n  String name = \"Rahul\";\n  double height = 5.8;\n  print(\"$name $age $height\");\n}",
+      "output": "Rahul 21 5.8",
+      "problem": {
+        "question": "Declare a String variable and print it.",
+        "expectedOutput": "Any string value"
+      }
+    },
+
+    {
+      "title": "Operators",
+      "description": "Operators are used to perform operations on variables and values. Dart supports arithmetic, relational, logical, assignment, and conditional operators.",
+      "example": "void main() {\n  int a = 10;\n  int b = 5;\n  print(a + b);\n}",
+      "output": "15",
+      "problem": {
+        "question": "Write a Dart program to divide two numbers and print the result.",
+        "expectedOutput": "Division result"
+      }
+    },
+
+    {
+      "title": "Conditional Statements",
+      "description": "Conditional statements allow programs to execute code based on conditions. Dart provides if, else, else-if, and switch statements for decision making.",
+      "example": "void main() {\n  int num = 4;\n  if (num % 2 == 0) {\n    print(\"Even\");\n  } else {\n    print(\"Odd\");\n  }\n}",
+      "output": "Even",
+      "problem": {
+        "question": "Write a program to check whether a number is positive or negative.",
+        "expectedOutput": "Positive or Negative"
+      }
+    },
+
+    {
+      "title": "Loops",
+      "description": "Loops are used to repeat a block of code multiple times. Dart supports for, while, and do-while loops.",
+      "example": "void main() {\n  for (int i = 1; i <= 5; i++) {\n    print(i);\n  }\n}",
+      "output": "1 2 3 4 5",
+      "problem": {
+        "question": "Print numbers from 1 to 10 using a loop.",
+        "expectedOutput": "1 to 10 printed"
+      }
+    },
+
+    {
+      "title": "Functions",
+      "description": "Functions are reusable blocks of code that perform specific tasks. Dart supports named functions, optional parameters, and arrow syntax for short functions.",
+      "example": "int add(int a, int b) {\n  return a + b;\n}\n\nvoid main() {\n  print(add(5, 3));\n}",
+      "output": "8",
+      "problem": {
+        "question": "Create a function to calculate the cube of a number.",
+        "expectedOutput": "Cube value"
+      }
+    },
+
+    {
+      "title": "Object-Oriented Programming (OOP)",
+      "description": "Dart is a fully object-oriented language. Everything in Dart is an object. It supports classes, objects, inheritance, encapsulation, and polymorphism.",
+      "example": "class Student {\n  String name = \"Ravi\";\n  int age = 20;\n}\n\nvoid main() {\n  Student s = Student();\n  print(\"${s.name} ${s.age}\");\n}",
+      "output": "Ravi 20",
+      "problem": {
+        "question": "Create a class with two properties and print them using an object.",
+        "expectedOutput": "Property values"
+      }
+    },
+
+    {
+      "title": "Collections (List, Set, Map)",
+      "description": "Dart provides powerful collection types like List, Set, and Map to store and manage groups of data efficiently.",
+      "example": "void main() {\n  List<int> numbers = [1, 2, 3];\n  print(numbers[0]);\n}",
+      "output": "1",
+      "problem": {
+        "question": "Create a List of 5 numbers and print them.",
+        "expectedOutput": "5 numbers printed"
+      }
+    },
+
+    {
+      "title": "Null Safety",
+      "description": "Dart has built-in null safety to prevent null reference errors. By default, variables cannot contain null unless specified with a question mark (?).",
+      "example": "void main() {\n  String? name;\n  name = \"Rahul\";\n  print(name);\n}",
+      "output": "Rahul",
+      "problem": {
+        "question": "Declare a nullable variable and assign a value to it.",
+        "expectedOutput": "Variable value printed"
+      }
+    },
+
+    {
+      "title": "Asynchronous Programming (Future & async/await)",
+      "description": "Dart supports asynchronous programming using Future, async, and await keywords. This is especially important when working with APIs and Flutter applications.",
+      "example": "Future<String> fetchData() async {\n  return \"Data received\";\n}\n\nvoid main() async {\n  print(await fetchData());\n}",
+      "output": "Data received",
+      "problem": {
+        "question": "Create an async function that returns a message.",
+        "expectedOutput": "Message printed using async"
+      }
+    }
+
+  ]
+}

@@ -1,0 +1,177 @@
+/* ===== Main Container ===== */
+
+.learningContainer {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+  color: #f1f5f9;
+}
+
+/* ===== Progress Section ===== */
+
+.progressWrapper {
+  width: 100%;
+  max-width: 900px;
+  margin-bottom: 30px;
+}
+
+.progressBar {
+  width: 100%;
+  height: 10px;
+  background-color: #334155;
+  border-radius: 50px;
+  overflow: hidden;
+  box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  transition: width 0.4s ease-in-out;
+  border-radius: 50px;
+}
+
+.progressText {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+/* ===== Topic Card ===== */
+
+.topicCard {
+  width: 100%;
+  max-width: 900px;
+  background: #1e293b;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease;
+}
+
+.topicCard:hover {
+  transform: translateY(-5px);
+}
+
+.topicTitle {
+  font-size: 28px;
+  margin-bottom: 15px;
+  color: #38bdf8;
+}
+
+.topicDescription {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #e2e8f0;
+}
+
+/* ===== Example Box ===== */
+
+.exampleBox,
+.methodsBox {
+  margin-top: 25px;
+  padding: 20px;
+  background: #0f172a;
+  border-radius: 12px;
+  border: 1px solid #334155;
+}
+
+.exampleBox h3,
+.methodsBox h3 {
+  margin-bottom: 10px;
+  color: #6366f1;
+}
+
+/* ===== Code Blocks ===== */
+
+pre {
+  background: #0d1117;
+  color: #38bdf8;
+  padding: 15px;
+  border-radius: 10px;
+  overflow-x: auto;
+  font-size: 14px;
+  line-height: 1.5;
+  border: 1px solid #1f2937;
+  margin-top: 10px;
+}
+
+.output {
+  color: #22c55e;
+}
+
+/* ===== Methods Card ===== */
+
+.methodCard {
+  background: #111827;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 10px;
+  border-left: 4px solid #38bdf8;
+}
+
+/* ===== Buttons ===== */
+
+.btnGroup {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.navBtn,
+.practiceBtn {
+  padding: 10px 20px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.navBtn {
+  background: #334155;
+  color: #f1f5f9;
+}
+
+.navBtn:hover:not(:disabled) {
+  background: #475569;
+  transform: scale(1.05);
+}
+
+.navBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.practiceBtn {
+  background: linear-gradient(90deg, #6366f1, #38bdf8);
+  color: white;
+}
+
+.practiceBtn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px rgba(99,102,241,0.6);
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 768px) {
+  .topicCard {
+    padding: 20px;
+  }
+
+  .topicTitle {
+    font-size: 22px;
+  }
+
+  .btnGroup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

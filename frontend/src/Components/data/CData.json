@@ -1,0 +1,118 @@
+{
+  "language": "C",
+  "description": "C is a powerful, general-purpose programming language developed by Dennis Ritchie in 1972. It is widely used for system programming, embedded systems, operating systems, and performance-critical applications. C provides low-level memory access and is considered the foundation of many modern programming languages.",
+
+  "topics": [
+
+    {
+      "title": "Introduction to C",
+      "description": "C is a compiled programming language. It requires a compiler to convert source code into machine code before execution. C programs typically start execution from the main() function.",
+      "example": "#include <stdio.h>\n\nint main() {\n  printf(\"Hello, World!\\n\");\n  return 0;\n}",
+      "output": "Hello, World!",
+      "problem": {
+        "question": "Write a C program to print 'Welcome to C Programming'.",
+        "expectedOutput": "Welcome to C Programming"
+      }
+    },
+
+    {
+      "title": "Variables and Data Types",
+      "description": "Variables are used to store data in memory. C requires explicit declaration of data types such as int, float, char, and double before using variables.",
+      "example": "#include <stdio.h>\n\nint main() {\n  int age = 20;\n  float height = 5.9;\n  char grade = 'A';\n  printf(\"%d %.1f %c\", age, height, grade);\n  return 0;\n}",
+      "output": "20 5.9 A",
+      "problem": {
+        "question": "Declare an integer variable and print its value.",
+        "expectedOutput": "Any integer value"
+      }
+    },
+
+    {
+      "title": "Operators",
+      "description": "Operators are symbols used to perform operations on variables and values. C supports arithmetic, relational, logical, and assignment operators.",
+      "example": "#include <stdio.h>\n\nint main() {\n  int a = 10, b = 5;\n  printf(\"%d\", a + b);\n  return 0;\n}",
+      "output": "15",
+      "problem": {
+        "question": "Write a program to multiply two numbers and print the result.",
+        "expectedOutput": "Product of two numbers"
+      }
+    },
+
+    {
+      "title": "Conditional Statements",
+      "description": "Conditional statements allow decision-making in programs. C provides if, if-else, else-if ladder, and switch statements.",
+      "example": "#include <stdio.h>\n\nint main() {\n  int num = 10;\n  if(num > 0)\n    printf(\"Positive\");\n  else\n    printf(\"Negative\");\n  return 0;\n}",
+      "output": "Positive",
+      "problem": {
+        "question": "Write a program to check whether a number is even or odd.",
+        "expectedOutput": "Even or Odd"
+      }
+    },
+
+    {
+      "title": "Loops",
+      "description": "Loops are used to execute a block of code repeatedly. C supports for, while, and do-while loops.",
+      "example": "#include <stdio.h>\n\nint main() {\n  for(int i = 1; i <= 5; i++) {\n    printf(\"%d \", i);\n  }\n  return 0;\n}",
+      "output": "1 2 3 4 5",
+      "problem": {
+        "question": "Print numbers from 1 to 10 using a loop.",
+        "expectedOutput": "1 2 3 4 5 6 7 8 9 10"
+      }
+    },
+
+    {
+      "title": "Functions",
+      "description": "Functions are reusable blocks of code that perform a specific task. C requires function declaration and definition.",
+      "example": "#include <stdio.h>\n\nint add(int a, int b) {\n  return a + b;\n}\n\nint main() {\n  printf(\"%d\", add(5, 3));\n  return 0;\n}",
+      "output": "8",
+      "problem": {
+        "question": "Create a function to calculate the square of a number.",
+        "expectedOutput": "Square of given number"
+      }
+    },
+
+    {
+      "title": "Arrays",
+      "description": "Arrays are collections of elements of the same data type stored in contiguous memory locations.",
+      "example": "#include <stdio.h>\n\nint main() {\n  int arr[3] = {1, 2, 3};\n  printf(\"%d\", arr[0]);\n  return 0;\n}",
+      "output": "1",
+      "problem": {
+        "question": "Create an array of 5 integers and print all elements.",
+        "expectedOutput": "5 integer values"
+      }
+    },
+
+    {
+      "title": "Pointers",
+      "description": "Pointers are variables that store memory addresses. They are powerful features of C and are widely used in system programming.",
+      "example": "#include <stdio.h>\n\nint main() {\n  int a = 10;\n  int *ptr = &a;\n  printf(\"%d\", *ptr);\n  return 0;\n}",
+      "output": "10",
+      "problem": {
+        "question": "Declare a pointer to an integer and print its value using dereferencing.",
+        "expectedOutput": "Integer value"
+      }
+    },
+
+    {
+      "title": "Structures",
+      "description": "Structures allow grouping of variables of different data types under a single name.",
+      "example": "#include <stdio.h>\n\nstruct Student {\n  char name[20];\n  int age;\n};\n\nint main() {\n  struct Student s = {\"Rahul\", 21};\n  printf(\"%s %d\", s.name, s.age);\n  return 0;\n}",
+      "output": "Rahul 21",
+      "problem": {
+        "question": "Create a structure to store employee details and print them.",
+        "expectedOutput": "Employee details"
+      }
+    },
+
+    {
+      "title": "Dynamic Memory Allocation",
+      "description": "Dynamic memory allocation allows memory allocation at runtime using malloc(), calloc(), realloc(), and free() functions.",
+      "example": "#include <stdio.h>\n#include <stdlib.h>\n\nint main() {\n  int *ptr = (int*) malloc(sizeof(int));\n  *ptr = 25;\n  printf(\"%d\", *ptr);\n  free(ptr);\n  return 0;\n}",
+      "output": "25",
+      "problem": {
+        "question": "Allocate memory for an integer dynamically and print its value.",
+        "expectedOutput": "Integer value"
+      }
+    }
+
+  ]
+}

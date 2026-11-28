@@ -1,0 +1,210 @@
+{
+  "language": "Web Development",
+  "topics": [
+    {
+      "title": "Introduction to Web Development",
+      "description": "Web development involves creating websites and web applications using three core technologies: HTML for structure, CSS for styling, and JavaScript for interactivity. Together they form the foundation of the modern web.",
+      "example": "<h1>Hello World</h1>",
+      "output": "Displays Hello World on webpage"
+    },
+
+    {
+      "title": "HTML Basics",
+      "description": "HTML (HyperText Markup Language) is used to structure content on the web. It uses tags to define elements like headings, paragraphs, images, and links.",
+      "example": "<!DOCTYPE html>\n<html>\n<head>\n<title>Page</title>\n</head>\n<body>\n<h1>Hello</h1>\n</body>\n</html>",
+      "output": "Displays heading Hello"
+    },
+
+    {
+      "title": "HTML Elements",
+      "description": "HTML elements consist of opening tags, content, and closing tags. Some tags are self-closing like img and br.",
+      "example": "<p>This is paragraph</p>",
+      "output": "This is paragraph"
+    },
+
+    {
+      "title": "HTML Links and Images",
+      "description": "Links allow navigation between pages using the anchor tag, while images display pictures using the img tag.",
+      "example": "<a href=\"https://google.com\">Visit</a>\n<img src=\"image.png\" />",
+      "output": "Clickable link and image"
+    },
+
+    {
+      "title": "HTML Forms",
+      "description": "Forms are used to collect user input. They include input fields, buttons, checkboxes, and more.",
+      "example": "<form>\n<input type=\"text\" placeholder=\"Enter name\" />\n<button>Submit</button>\n</form>",
+      "output": "Input box with button"
+    },
+
+    {
+      "title": "CSS Introduction",
+      "description": "CSS (Cascading Style Sheets) is used to style HTML elements. It controls colors, layouts, spacing, fonts, and responsiveness.",
+      "example": "h1 { color: red; }",
+      "output": "Heading becomes red"
+    },
+
+    {
+      "title": "CSS Selectors",
+      "description": "Selectors target HTML elements for styling. Common selectors include element, class, and id selectors.",
+      "example": ".box { background: blue; }",
+      "output": "Elements with class box become blue"
+    },
+
+    {
+      "title": "CSS Box Model",
+      "description": "The CSS box model consists of content, padding, border, and margin. It defines spacing and layout of elements.",
+      "example": "div { margin: 10px; padding: 20px; border: 1px solid black; }",
+      "output": "Div with spacing"
+    },
+
+    {
+      "title": "Flexbox",
+      "description": "Flexbox is a layout system for aligning items horizontally or vertically with ease.",
+      "example": ".container { display: flex; justify-content: center; }",
+      "output": "Items centered"
+    },
+
+    {
+      "title": "CSS Grid",
+      "description": "CSS Grid is used for complex two-dimensional layouts with rows and columns.",
+      "example": ".grid { display: grid; grid-template-columns: 1fr 1fr; }",
+      "output": "Two column layout"
+    },
+
+    {
+      "title": "Responsive Design",
+      "description": "Responsive design ensures websites look good on all devices using media queries.",
+      "example": "@media (max-width:600px) { body { background: red; } }",
+      "output": "Background changes on small screens"
+    },
+
+    {
+      "title": "JavaScript Introduction",
+      "description": "JavaScript is a programming language used to create dynamic and interactive web pages. It can modify HTML, handle events, and communicate with servers.",
+      "example": "console.log(\"Hello JS\")",
+      "output": "Hello JS"
+    },
+
+    {
+      "title": "Variables in JavaScript",
+      "description": "Variables store data values. JavaScript supports var, let, and const.",
+      "example": "let x = 10;\nconsole.log(x);",
+      "output": "10"
+    },
+
+    {
+      "title": "Data Types",
+      "description": "JavaScript data types include number, string, boolean, object, undefined, null, and symbol.",
+      "example": "let name = \"Manoj\";\nconsole.log(typeof name);",
+      "output": "string"
+    },
+
+    {
+      "title": "Functions",
+      "description": "Functions are reusable blocks of code that perform specific tasks.",
+      "example": "function add(a,b){ return a+b }\nconsole.log(add(2,3))",
+      "output": "5"
+    },
+
+    {
+      "title": "Arrays",
+      "description": "Arrays store multiple values in a single variable.",
+      "example": "let arr = [1,2,3];\nconsole.log(arr[0]);",
+      "output": "1",
+      "methods": [
+        {
+          "name": "push()",
+          "example": "arr.push(4)",
+          "output": "Adds element"
+        },
+        {
+          "name": "pop()",
+          "example": "arr.pop()",
+          "output": "Removes last element"
+        },
+        {
+          "name": "map()",
+          "example": "arr.map(x => x*2)",
+          "output": "New array"
+        }
+      ]
+    },
+
+    {
+      "title": "Objects",
+      "description": "Objects store key-value pairs.",
+      "example": "let user = {name:\"Manoj\", age:20};\nconsole.log(user.name);",
+      "output": "Manoj"
+    },
+
+    {
+      "title": "DOM Manipulation",
+      "description": "DOM allows JavaScript to interact with HTML elements dynamically.",
+      "example": "document.getElementById(\"demo\").innerHTML = \"Hello\";",
+      "output": "Content changes"
+    },
+
+    {
+      "title": "Events",
+      "description": "Events allow user interaction such as clicks, typing, and mouse movements.",
+      "example": "button.onclick = () => alert(\"Clicked\");",
+      "output": "Alert appears"
+    },
+
+    {
+      "title": "ES6 Features",
+      "description": "Modern JavaScript includes arrow functions, template literals, destructuring, and modules.",
+      "example": "const add = (a,b) => a+b;",
+      "output": "Function created"
+    },
+
+    {
+      "title": "Promises",
+      "description": "Promises handle asynchronous operations in JavaScript.",
+      "example": "let p = new Promise(resolve => resolve(10));\np.then(console.log);",
+      "output": "10"
+    },
+
+    {
+      "title": "Async Await",
+      "description": "Async/Await simplifies working with promises.",
+      "example": "async function test(){ return 5 }\ntest().then(console.log)",
+      "output": "5"
+    },
+
+    {
+      "title": "Fetch API",
+      "description": "Fetch API is used to make HTTP requests to servers.",
+      "example": "fetch('https://api.com').then(res => res.json())",
+      "output": "Data received"
+    },
+
+    {
+      "title": "Local Storage",
+      "description": "Local storage allows saving data in browser.",
+      "example": "localStorage.setItem('name','Manoj');",
+      "output": "Data stored"
+    },
+
+    {
+      "title": "Advanced JavaScript Concepts",
+      "description": "Includes closures, callbacks, hoisting, prototypes, and event loop concepts used in professional development.",
+      "example": "function outer(){ let x=10; return () => console.log(x) }",
+      "output": "Closure created"
+    },
+
+    {
+      "title": "Web APIs",
+      "description": "Web APIs include Geolocation, Notifications, Canvas, and more provided by browsers.",
+      "example": "navigator.geolocation.getCurrentPosition(console.log)",
+      "output": "Location data"
+    },
+
+    {
+      "title": "Project Structure",
+      "description": "A typical web project includes index.html, style.css, and script.js files organized properly.",
+      "example": "index.html\nstyle.css\nscript.js",
+      "output": "Project created"
+    }
+  ]
+}

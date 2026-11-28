@@ -1,0 +1,65 @@
+.learningPage{
+  padding:40px;
+  color:white;
+}
+
+.learningHero{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.learningHero h1{
+  font-size:40px;
+  margin-bottom:10px;
+}
+
+.startBtn{
+  margin-top:20px;
+  padding:12px 25px;
+  background:#6366f1;
+  border:none;
+  border-radius:8px;
+  color:white;
+  cursor:pointer;
+}
+
+.rulesGrid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+  margin-top:30px;
+}
+
+.ruleCard{
+  background:#1e293b;
+  padding:20px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.ruleCard:hover{
+  transform:translateY(-5px);
+}
+
+.learningPath{
+  margin-top:60px;
+  text-align:center;
+}
+
+.pathFlow{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:15px;
+  margin-top:20px;
+}
+
+.pathStep{
+  background:#6366f1;
+  padding:10px 20px;
+  border-radius:8px;
+}
+
+.arrow{
+  font-size:24px;
+}

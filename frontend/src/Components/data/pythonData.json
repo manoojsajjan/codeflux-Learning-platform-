@@ -1,0 +1,315 @@
+{
+  "language": "Python",
+  "description": "Python is a powerful, high-level, and easy-to-learn programming language. It is widely used in web development, automation, artificial intelligence, data science, software development, cybersecurity, and many other fields. Python focuses on readability and simplicity, making it an excellent language for beginners as well as professionals.",
+
+  "topics": [
+
+    {
+      "title": "Introduction to Python",
+      "description": "Python is an interpreted programming language, which means code runs line by line without requiring compilation. It supports multiple programming paradigms including procedural, object-oriented, and functional programming. Python syntax is simple and resembles English language, making it easy to read and write.",
+      "example": "print(\"Hello, World!\")",
+      "output": "Hello, World!",
+      "problem": {
+        "question": "Write a Python program to print 'Welcome to Python'.",
+        "expectedOutput": "Welcome to Python"
+      }
+    },
+
+    {
+      "title": "Variables",
+      "description": "Variables are used to store data values in memory. Python does not require declaring variable types explicitly. The type is automatically assigned based on the value.",
+      "example": "name = \"Manoj\"\nage = 22\nheight = 5.8\nprint(name, age, height)",
+      "output": "Manoj 22 5.8",
+      "problem": {
+        "question": "Create variables for your name and age and print them.",
+        "expectedOutput": "YourName YourAge"
+      }
+    },
+
+    {
+      "title": "Data Types",
+      "description": "Python provides multiple built-in data types to store different kinds of data. Common types include integers, floats, strings, booleans, lists, tuples, sets, and dictionaries.",
+      "example": "x = 10\nprint(type(x))",
+      "output": "<class 'int'>",
+      "problem": {
+        "question": "Create variables of type int, float, and string and print their types.",
+        "expectedOutput": "<class 'int'>"
+      }
+    },
+
+    {
+      "title": "Type Casting",
+      "description": "Type casting means converting one data type into another. Python provides functions like int(), float(), str() for conversion.",
+      "example": "x = \"10\"\ny = int(x)\nprint(y)",
+      "output": "10",
+      "problem": {
+        "question": "Convert string '25' into integer and print it.",
+        "expectedOutput": "25"
+      }
+    },
+
+    {
+      "title": "Strings",
+      "description": "Strings are sequences of characters enclosed in quotes. Python provides many built-in methods to manipulate strings such as converting case, removing spaces, replacing text, and splitting strings.",
+      "example": "text = \"Python\"\nprint(text)",
+      "output": "Python",
+      "problem": {
+        "question": "Take a string 'hello world' and convert it to uppercase.",
+        "expectedOutput": "HELLO WORLD"
+      },
+      "methods": [
+        {
+          "name": "upper()",
+          "description": "Converts string to uppercase.",
+          "example": "text = \"hello\"\nprint(text.upper())",
+          "output": "HELLO"
+        },
+        {
+          "name": "lower()",
+          "description": "Converts string to lowercase.",
+          "example": "text = \"HELLO\"\nprint(text.lower())",
+          "output": "hello"
+        },
+        {
+          "name": "strip()",
+          "description": "Removes spaces from beginning and end.",
+          "example": "text = \" hello \"\nprint(text.strip())",
+          "output": "hello"
+        },
+        {
+          "name": "replace()",
+          "description": "Replaces part of a string with another value.",
+          "example": "text = \"hello\"\nprint(text.replace(\"h\",\"H\"))",
+          "output": "Hello"
+        },
+        {
+          "name": "split()",
+          "description": "Splits string into list.",
+          "example": "text = \"a,b,c\"\nprint(text.split(\",\"))",
+          "output": "['a','b','c']"
+        }
+      ]
+    },
+
+    {
+      "title": "Lists",
+      "description": "Lists are ordered collections that can store multiple values in a single variable. Lists are mutable, meaning you can change their values after creation.",
+      "example": "numbers = [1,2,3]\nprint(numbers)",
+      "output": "[1, 2, 3]",
+      "problem": {
+        "question": "Create a list [1,2,3,4] and append 5 to it.",
+        "expectedOutput": "[1, 2, 3, 4, 5]"
+      },
+      "methods": [
+        {
+          "name": "append()",
+          "description": "Adds element at end.",
+          "example": "lst = [1,2]\nlst.append(3)\nprint(lst)",
+          "output": "[1, 2, 3]"
+        },
+        {
+          "name": "insert()",
+          "description": "Adds element at specific position.",
+          "example": "lst = [1,3]\nlst.insert(1,2)\nprint(lst)",
+          "output": "[1, 2, 3]"
+        },
+        {
+          "name": "remove()",
+          "description": "Removes specific value.",
+          "example": "lst = [1,2,3]\nlst.remove(2)\nprint(lst)",
+          "output": "[1, 3]"
+        },
+        {
+          "name": "pop()",
+          "description": "Removes last element.",
+          "example": "lst = [1,2,3]\nlst.pop()\nprint(lst)",
+          "output": "[1, 2]"
+        },
+        {
+          "name": "sort()",
+          "description": "Sorts list.",
+          "example": "lst = [3,1,2]\nlst.sort()\nprint(lst)",
+          "output": "[1, 2, 3]"
+        },
+        {
+          "name": "reverse()",
+          "description": "Reverses list.",
+          "example": "lst = [1,2,3]\nlst.reverse()\nprint(lst)",
+          "output": "[3, 2, 1]"
+        },
+        {
+          "name": "count()",
+          "description": "Counts occurrences.",
+          "example": "lst = [1,1,2]\nprint(lst.count(1))",
+          "output": "2"
+        }
+      ]
+    },
+
+    {
+      "title": "Tuples",
+      "description": "Tuples are similar to lists but immutable, meaning their values cannot be changed after creation.",
+      "example": "t = (1,2,3)\nprint(t)",
+      "output": "(1, 2, 3)",
+       "problem": {
+        "question": "Create a tuple with 3 numbers and print it.",
+        "expectedOutput": "(1, 2, 3)"
+      }
+    },
+
+    {
+      "title": "Sets",
+      "description": "Sets are unordered collections with unique elements. They are useful for removing duplicates and performing mathematical operations like union and intersection.",
+      "example": "s = {1,2,3}\nprint(s)",
+      "output": "{1,2,3}",
+      "problem": {
+        "question": "Create a set with duplicate values and print unique elements.",
+        "expectedOutput": "{1, 2, 3}"
+      }
+    },
+
+    {
+      "title": "Dictionaries",
+      "description": "Dictionaries store data in key-value pairs. Each key must be unique.",
+      "example": "student = {\"name\":\"John\",\"age\":20}\nprint(student)",
+      "output": "{'name': 'John', 'age': 20}",
+      "problem": {
+        "question": "Create a dictionary with keys name and age and print it.",
+        "expectedOutput": "{'name': 'John', 'age': 20}"
+      }
+    },
+
+    {
+      "title": "Conditional Statements",
+      "description": "Conditional statements allow decision making in programs using if, elif, and else.",
+      "example": "x = 10\nif x > 5:\n    print(\"Greater\")\nelse:\n    print(\"Smaller\")",
+      "output": "Greater",
+      "problem": {
+        "question": "Check if a number is even or odd.",
+        "expectedOutput": "Even"
+      }
+    },
+
+    {
+      "title": "Loops",
+      "description": "Loops are used to repeat code execution multiple times. Python supports for loops and while loops.",
+      "example": "for i in range(5):\n    print(i)",
+      "output": "0 1 2 3 4",
+      "problem": {
+        "question": "Print numbers from 1 to 5 using a loop.",
+        "expectedOutput": "1 2 3 4 5"
+      }
+    },
+
+    {
+      "title": "Functions",
+      "description": "Functions are reusable blocks of code that perform a specific task. Functions help reduce code duplication.",
+      "example": "def greet(name):\n    return \"Hello \" + name\n\nprint(greet(\"Manoj\"))",
+      "output": "Hello Manoj",
+      "problem": {
+        "question": "Create a function that returns square of a number.",
+        "expectedOutput": "25"
+      }
+    },
+
+    {
+      "title": "Arrays",
+      "description": "Python does not have built-in arrays like other languages. Lists are commonly used as arrays. Python also provides array module for numeric arrays.",
+      "example": "arr = [1,2,3]\nprint(arr[0])",
+      "output": "1",
+      "problem": {
+        "question": "Find sum of elements in array [1,2,3,4].",
+        "expectedOutput": "10"
+      }
+    },
+
+    {
+      "title": "Linked List",
+      "description": "Linked list is a data structure where elements are connected using pointers. Python can implement linked lists using classes.",
+      "example": "class Node:\n    def __init__(self,data):\n        self.data=data\n        self.next=None",
+      "output": "Node created",
+      "problem": {
+        "question": "Create a node class with data and next pointer.",
+        "expectedOutput": "Node created"
+      }
+    },
+
+    {
+      "title": "Object Oriented Programming",
+      "description": "Python supports object-oriented programming including classes, objects, inheritance, polymorphism, and encapsulation.",
+      "example": "class Person:\n    def __init__(self,name):\n        self.name=name\n\np=Person(\"John\")\nprint(p.name)",
+      "output": "John",
+      "problem": {
+        "question": "Create a class Person with name property and print it.",
+        "expectedOutput": "John"
+      }
+    },
+
+    {
+      "title": "File Handling",
+      "description": "Python allows reading and writing files using open() function. Modes include read (r), write (w), and append (a).",
+      "example": "f=open(\"test.txt\",\"w\")\nf.write(\"Hello\")\nf.close()",
+      "output": "File written",
+       "problem": {
+        "question": "Write 'Hello File' into a file.",
+        "expectedOutput": "File written"
+      }
+    },
+
+    {
+      "title": "Exception Handling",
+      "description": "Exception handling prevents program crashes by handling runtime errors using try, except, and finally blocks.",
+      "example": "try:\n    x=1/0\nexcept:\n    print(\"Error occurred\")",
+      "output": "Error occurred",
+      "problem": {
+        "question": "Handle division by zero error using try-except.",
+        "expectedOutput": "Error occurred"
+      }
+    },
+
+    {
+      "title": "Modules and Packages",
+      "description": "Modules are files containing Python code. Packages are collections of modules. They help organize large programs.",
+      "example": "import math\nprint(math.sqrt(16))",
+      "output": "4.0",
+      "problem": {
+        "question": "Import math module and print square root of 25.",
+        "expectedOutput": "5.0"
+      }
+    },
+
+    {
+      "title": "Lambda Functions",
+      "description": "Lambda functions are small anonymous functions defined using lambda keyword.",
+      "example": "add = lambda a,b: a+b\nprint(add(2,3))",
+      "output": "5",
+      "problem": {
+        "question": "Create a lambda function to multiply two numbers.",
+        "expectedOutput": "20"
+      }
+    },
+
+    {
+      "title": "List Comprehension",
+      "description": "List comprehension provides a concise way to create lists.",
+      "example": "nums = [x for x in range(5)]\nprint(nums)",
+      "output": "[0,1,2,3,4]",
+      "problem": {
+        "question": "Create list of squares from 1 to 5 using comprehension.",
+        "expectedOutput": "[1, 4, 9, 16, 25]"
+      }
+    },
+
+    {
+      "title": "Decorators",
+      "description": "Decorators allow modifying function behavior without changing the function code.",
+      "example": "def my_decorator(func):\n    def wrapper():\n        print(\"Before\")\n        func()\n    return wrapper",
+      "output": "Decorator created",
+      "problem": {
+        "question": "Create a decorator that prints 'Start' before function.",
+        "expectedOutput": "Start"
+      }
+    }
+
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "language": "JavaScript",
+  "description": "JavaScript is a powerful, high-level, and dynamic programming language primarily used to make websites interactive. It runs inside web browsers and also on servers using environments like Node.js. JavaScript supports multiple programming paradigms including procedural, object-oriented, and functional programming. It is one of the core technologies of web development along with HTML and CSS, and is widely used in frontend, backend, mobile apps, and full-stack development.",
+  "topics": [
+    {
+      "title": "Introduction to JavaScript",
+      "description": "JavaScript is an interpreted programming language that runs directly in the browser. It allows developers to create dynamic and interactive web pages. JavaScript code can respond to user actions like clicks, form submissions, and keyboard input.",
+      "example": "console.log(\"Hello, World!\");",
+      "output": "Hello, World!",
+      "problem": {
+        "question": "Write a JavaScript program to print 'Welcome to JavaScript'.",
+        "expectedOutput": "Welcome to JavaScript"
+      }
+    },
+    {
+      "title": "Variables (var, let, const)",
+      "description": "Variables are used to store data values. In JavaScript, variables can be declared using var, let, or const. The let and const keywords are block-scoped and are recommended in modern JavaScript development.",
+      "example": "let name = \"Rahul\";\nconst age = 22;\nconsole.log(name, age);",
+      "output": "Rahul 22",
+      "problem": {
+        "question": "Create two variables for your name and age and print them.",
+        "expectedOutput": "YourName YourAge"
+      }
+    },
+    {
+      "title": "Data Types",
+      "description": "JavaScript supports different data types including string, number, boolean, null, undefined, object, and symbol. JavaScript is dynamically typed, meaning you do not need to declare the data type explicitly.",
+      "example": "let num = 10;\nlet text = \"Hello\";\nlet isActive = true;\nconsole.log(typeof num, typeof text, typeof isActive);",
+      "output": "number string boolean",
+      "problem": {
+        "question": "Create variables of type string, number, and boolean.",
+        "expectedOutput": "Different data types printed"
+      }
+    },
+
+    {
+      "title": "Operators",
+      "description": "Operators are used to perform operations on values and variables. JavaScript supports arithmetic, comparison, logical, assignment, and ternary operators.",
+      "example": "let a = 10;\nlet b = 5;\nconsole.log(a + b);",
+      "output": "15",
+      "problem": {
+        "question": "Write a program to find the remainder of two numbers.",
+        "expectedOutput": "Remainder value"
+      }
+    },
+
+    {
+      "title": "Conditional Statements",
+      "description": "Conditional statements allow programs to make decisions based on conditions. JavaScript provides if, else, else-if, and switch statements.",
+      "example": "let num = 5;\nif(num % 2 === 0) {\n  console.log(\"Even\");\n} else {\n  console.log(\"Odd\");\n}",
+      "output": "Odd",
+      "problem": {
+        "question": "Write a program to check whether a number is positive or negative.",
+        "expectedOutput": "Positive or Negative"
+      }
+    },
+
+    {
+      "title": "Loops",
+      "description": "Loops are used to execute a block of code multiple times. JavaScript supports for, while, and do-while loops for iteration.",
+      "example": "for(let i = 1; i <= 5; i++) {\n  console.log(i);\n}",
+      "output": "1 2 3 4 5",
+      "problem": {
+        "question": "Print numbers from 1 to 10 using a loop.",
+        "expectedOutput": "1 to 10 printed"
+      }
+    },
+
+    {
+      "title": "Functions",
+      "description": "Functions are reusable blocks of code that perform a specific task. JavaScript supports normal functions, arrow functions, and anonymous functions.",
+      "example": "function add(a, b) {\n  return a + b;\n}\nconsole.log(add(5, 3));",
+      "output": "8",
+      "problem": {
+        "question": "Create a function to calculate the square of a number.",
+        "expectedOutput": "Square value"
+      }
+    },
+
+    {
+      "title": "Arrays",
+      "description": "Arrays are used to store multiple values in a single variable. JavaScript arrays can store different data types and have many built-in methods like push(), pop(), map(), and filter().",
+      "example": "let arr = [1, 2, 3];\nconsole.log(arr[0]);",
+      "output": "1",
+      "problem": {
+        "question": "Create an array of 5 numbers and print them.",
+        "expectedOutput": "5 numbers printed"
+      }
+    },
+
+    {
+      "title": "Objects",
+      "description": "Objects are used to store data in key-value pairs. They are fundamental in JavaScript and are widely used in real-world applications.",
+      "example": "let student = {\n  name: \"Ravi\",\n  age: 20\n};\nconsole.log(student.name);",
+      "output": "Ravi",
+      "problem": {
+        "question": "Create an object with two properties and print them.",
+        "expectedOutput": "Object values"
+      }
+    },
+
+    {
+      "title": "DOM Manipulation",
+      "description": "The Document Object Model (DOM) allows JavaScript to interact with HTML elements. Using DOM methods, you can change content, styles, and structure of web pages dynamically.",
+      "example": "document.getElementById(\"demo\").innerText = \"Hello JS\";",
+      "output": "Text inside element changes",
+      "problem": {
+        "question": "Select an HTML element and change its text content.",
+        "expectedOutput": "Updated text displayed"
+      }
+    },
+
+    {
+      "title": "Asynchronous JavaScript (Promises & Async/Await)",
+      "description": "JavaScript supports asynchronous programming to handle tasks like API calls and timers without blocking the main thread. Promises and async/await make asynchronous code easier to read and manage.",
+      "example": "async function fetchData() {\n  return \"Data received\";\n}\nfetchData().then(console.log);",
+      "output": "Data received",
+      "problem": {
+        "question": "Create a simple async function that returns a message.",
+        "expectedOutput": "Message printed using async"
+      }
+    }
+
+  ]
+}

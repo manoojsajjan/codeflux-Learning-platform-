@@ -1,0 +1,2 @@
+hellow="manoj"
+print(hellow)

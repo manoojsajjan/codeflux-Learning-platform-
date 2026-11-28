@@ -1,0 +1,29 @@
+<svg width="900" height="520" viewBox="0 0 900 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="900" height="520" rx="24" fill="url(#bgGradient)" />
+
+  <!-- Code Window -->
+  <rect x="80" y="70" width="740" height="380" rx="18" fill="#0F172A" />
+
+  <!-- Header Dots -->
+  <circle cx="110" cy="100" r="6" fill="#EF4444"/>
+  <circle cx="130" cy="100" r="6" fill="#FACC15"/>
+  <circle cx="150" cy="100" r="6" fill="#22C55E"/>
+
+  <!-- Java Logo Cup -->
+  <g transform="translate(360 160)">
+    <!-- Cup -->
+    <path d="M0 40 H120 V120 C120 150 0 150 0 120 Z" fill="#E76F00"/>
+    <rect x="20" y="120" width="80" height="14" rx="6" fill="#B45309"/>
+
+    <!-- Handle -->
+    <path d="M120 60 C150 60 150 120 120 120" stroke="#E76F00" stroke-width="10" fill="none"/>
+
+    <!-- Steam -->
+    <path d="M30 0 C10 -20 40 -30 30 -50" stroke="#F97316" stroke-width="4" fill="none"/>
+    <path d="M60 0 C40 -20 70 -30 60 -50" stroke="#FB923C" stroke-width="4" fill="none"/>
+    <path d="M90 0 C70 -20 100 -30 90 -50" stroke="#FDBA74" stroke-width="4" fill="none"/>
+  </g>
+
+  <!-- Java Text -->
+  <text
