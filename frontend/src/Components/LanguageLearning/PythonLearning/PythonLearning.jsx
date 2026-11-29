@@ -13,10 +13,10 @@ function PythonLearning() {
   console.log(currQues, typeof (currQues))
   useEffect(() => {
     gettingAllData();
-  }, [])
+}, [gettingAllData]);
   useEffect(() => {
     setPracticeLang("runpy");
-  }, []);
+  }, [setPracticeLang("runpy")]);
 
   const topics = pythonData.topics;
   const navigate = useNavigate();

@@ -1,11 +1,11 @@
 import React, { useContext, useState, useEffect } from "react";
 import pythonData from "../../data/RData.json";
 
-import { Link, useNavigate } from 'react-router-dom'
+import {  useNavigate } from 'react-router-dom'
 import UserContext from "../../Context";
 
 function RLearning() {
-  const { UpdateUserLearnDetails, setPracticeQues, userLearnDetails, loading, setPracticeLang, gettingAllData } = useContext(UserContext)
+  const {  setPracticeQues, userLearnDetails,  setPracticeLang, gettingAllData } = useContext(UserContext)
 
   let storedData = JSON.parse(localStorage.getItem("userDetails"));
   let currQues = storedData?.rLearning || 0;
