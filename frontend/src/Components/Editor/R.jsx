@@ -18,7 +18,7 @@ function R() {
     };
 
     try {
-      const response = await fetch("http://localhost:5000/runr", {
+      const response = await fetch("https://https-github-com-manoojsajjan.onrender.com/runr", {
         method: 'POST',
         headers: {
           "Content-Type": "application/json"

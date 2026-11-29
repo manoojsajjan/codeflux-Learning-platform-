@@ -31,7 +31,7 @@ function ChatBot({ language }) {
 
   const fetchHistory = async () => {
 
-    const res = await fetch("http://localhost:5000/chat/history", {
+    const res = await fetch("https://https-github-com-manoojsajjan.onrender.com/chat/history", {
       headers: { token: Cookies.get("token") }
     });
 
@@ -72,7 +72,7 @@ function ChatBot({ language }) {
 
     try {
 
-      const res = await fetch("http://localhost:5000/chat", {
+      const res = await fetch("https://https-github-com-manoojsajjan.onrender.com/chat", {
 
         method: "POST",
 

@@ -28,7 +28,7 @@ function PracticePage() {
   const runCode = async () => {
     setRunning(true)
     try {
-      const res = await fetch(`http://localhost:5000/${practiceLang}`, {
+      const res = await fetch(`https://https-github-com-manoojsajjan.onrender.com/${practiceLang}`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

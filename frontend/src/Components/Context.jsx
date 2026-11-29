@@ -32,7 +32,7 @@ export const UserContextProvider = ({ children }) => {
     setLoading(true)
     try {
       const data = await axios.post(
-        "http://localhost:5000/gettingUserProf",
+        "https://https-github-com-manoojsajjan.onrender.com/gettingUserProf",
         {},
         {
           headers: {
@@ -66,7 +66,7 @@ export const UserContextProvider = ({ children }) => {
   const fetchingUserDetails = async () => {
     setLoading(true);
     try {
-      const resp = await axios.get("http://localhost:5000/leaderboard", {
+      const resp = await axios.get("https://https-github-com-manoojsajjan.onrender.com/leaderboard", {
         headers: {
           token: Cookies.get("token"),
         }
@@ -92,7 +92,7 @@ export const UserContextProvider = ({ children }) => {
   const loginUser = async (e, username, password, history2) => {
     e.preventDefault();
 
-    const res = await fetch('http://localhost:5000/login', {
+    const res = await fetch('https://https-github-com-manoojsajjan.onrender.com/login', {
       method: 'POST',
       headers: {
         "Content-Type": "application/json"
@@ -136,7 +136,7 @@ export const UserContextProvider = ({ children }) => {
 
     try {
       const resp = await axios.post(
-        "http://localhost:5000/updateUser",
+        "https://https-github-com-manoojsajjan.onrender.com/updateUser",
         data,   
         {
           headers: {
@@ -155,7 +155,7 @@ export const UserContextProvider = ({ children }) => {
   const updateDsaUserData = async (id) => {
     try {
         await axios.post(
-          "http://localhost:5000/solve-problem",
+          "https://https-github-com-manoojsajjan.onrender.com/solve-problem",
           {questionId:id},
           {
             headers: {
@@ -211,7 +211,7 @@ export const UserContextProvider = ({ children }) => {
 
   const resetingPassword=async(email,navigate)=>{
     try{
-         const resp=await axios.post("http://localhost:5000/forget-passw",{email:email})
+         const resp=await axios.post("https://https-github-com-manoojsajjan.onrender.com/forget-passw",{email:email})
          console.log(resp);
          Cookies.set("otpToken",resp.data.activationToken)
          alert(resp.data.message);
@@ -222,7 +222,7 @@ export const UserContextProvider = ({ children }) => {
   }
   const verifyingOtp=async(otp)=>{
     try{
-      const resp=await axios.post("http://localhost:5000/verify",{otp:otp},{
+      const resp=await axios.post("https://https-github-com-manoojsajjan.onrender.com/verify",{otp:otp},{
         headers:{
           activationToken:Cookies.get("otpToken")
         }
@@ -237,7 +237,7 @@ export const UserContextProvider = ({ children }) => {
 
   const ChangingPassword=async(newPassword,navigate)=>{
     try{
-        const resp=await axios.post("http://localhost:5000/change-pass",{newPassword},{
+        const resp=await axios.post("https://https-github-com-manoojsajjan.onrender.com/change-pass",{newPassword},{
           headers:{token:Cookies.get("token")},
         })
         console.log(resp);

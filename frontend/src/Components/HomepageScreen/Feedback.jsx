@@ -27,7 +27,7 @@ function Feedback() {
 
         
         const res = fetch(
-            'http://localhost:5000/feedBack',{
+            'https://https-github-com-manoojsajjan.onrender.com/feedBack',{
                 method:"POST",
                 headers:{
                     token:localStorage.getItem("token"),

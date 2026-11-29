@@ -46,7 +46,7 @@ function DsaExecutor() {
         setResult(null)
 
         try {
-            const res = await fetch(`http://localhost:5000/${language}`, {
+            const res = await fetch(`https://https-github-com-manoojsajjan.onrender.com/${language}`, {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
@@ -86,7 +86,7 @@ function DsaExecutor() {
 
             for (let test of currentQuestionDsa.testCases) {
 
-                const res = await fetch(`http://localhost:5000/${language}`, {
+                const res = await fetch(`https://https-github-com-manoojsajjan.onrender.com/${language}`, {
                     method: "POST",
                     headers: {
                         "Content-Type": "application/json"

@@ -21,7 +21,7 @@ function Java() {
   toast.loading('Executing Java code...');
 
   try {
-    const response = await fetch("http://localhost:5000/runjava", {
+    const response = await fetch("https://https-github-com-manoojsajjan.onrender.com/runjava", {
       method: 'POST',
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ language: "java", code })

@@ -18,7 +18,7 @@ function C() {
     toast.loading('Please wait while C code is executing...')
 
     try {
-      const response = await fetch("http://localhost:5000/runc", {
+      const response = await fetch("https://https-github-com-manoojsajjan.onrender.com/runc", {
         method: 'POST',
         headers: {
           "Content-Type": "application/json"
