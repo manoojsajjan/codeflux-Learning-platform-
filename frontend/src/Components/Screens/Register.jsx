@@ -52,7 +52,7 @@ function Register() {
     formData.append("role", role);
     formData.append("image", img); // 🔥 VERY IMPORTANT
 
-    const res = await fetch("http://localhost:5000/register", {
+    const res = await fetch("https://https-github-com-manoojsajjan.onrender.com/register", {
       method: "POST",
       body: formData, // ✅ no JSON
     });
