@@ -1,9 +1,9 @@
 import React, { useContext, useState } from 'react'
 import { NavLink, useNavigate } from 'react-router-dom'
 import Login_svg from '../../assets/Back-to-work-pana.png';
-import blog_svg from '../../assets/blobanimation.svg';
-import { toast } from 'react-hot-toast';
-import { UsedContext } from '../App'
+// import blog_svg from '../../assets/blobanimation.svg';
+// import { toast } from 'react-hot-toast';
+// import { UsedContext } from '../App'
 import UserContext from '../Context';
 
 function Login() {
@@ -11,7 +11,7 @@ function Login() {
   const {loginUser}=useContext(UserContext)
   const history2 = useNavigate();
 
-  const width2 = window.outerWidth;
+  // const width2 = window.outerWidth;
 
   const [username, setUsername] = useState('');
   const [password, setpassword] = useState('');

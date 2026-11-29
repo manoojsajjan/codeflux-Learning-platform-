@@ -15,7 +15,7 @@ import dsaImg from '../../assets/dsaimage.jfif'
 function Homepage() {
   const { userLearnDetails, loading,isAuth } = useContext(UserContext);
 
-  const [open, setOpen] = useState(false)
+  // const [open, setOpen] = useState(false)
 
   const width2 = window.outerWidth;
 

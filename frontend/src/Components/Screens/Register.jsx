@@ -1,6 +1,6 @@
 import React, { useState } from 'react'
 import Login_svg from '../../assets/Login-amico.svg';
-import blog_svg from '../../assets/blobanimation.svg';
+// import blog_svg from '../../assets/blobanimation.svg';
 import { NavLink } from 'react-router-dom';
 // import { useFormik } from 'formik';
 // import { registerSchema } from './schema';
