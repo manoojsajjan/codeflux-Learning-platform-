@@ -40,7 +40,7 @@
 ## [ A ] Overview of CodoFile Compiler 
   <!-- ![Overview](./images/overview.png) -->
   ### 1. Home Page
-  ![HomePage](./documentation/Project Assets/Screenshot 2026-02-19 181437.png)
+  ![HomePage](./documentation/Project%20Assets/Screenshot%202026-02-19%20181437.png)
 
   ### 2. JavaScript Editor Page
   ![JavaScriptEditorPage](./documentation/Project%20Assets/JavascriptEditorPage.PNG)
