@@ -40,34 +40,47 @@
 ## [ A ] Overview of CodoFile Compiler 
   <!-- ![Overview](./images/overview.png) -->
   ### 1. Home Page
-  ![HomePage](./documentation/Project%20Assets/Screenshot%202026-02-19%20181437.png)
+  ![HomePage](./documentation/Project%20Assets/homePagec.png)
 
   ### 2. JavaScript Editor Page
-  ![JavaScriptEditorPage](./documentation/Project%20Assets/JavascriptEditorPage.PNG)
+  ![JavaScriptEditorPage](./documentation/Project%20Assets/languageexecutionplatformc.png)
 
   ### 3. Python Editor Page
-  ![PythonEditorpage](./documentation/Project%20Assets/PythonEditorPage.PNG)
+  ![PythonEditorpage](./documentation/Project%20Assets/)
 
   ### 4. Dart Editor Page
   ![DartEditorPage](./documentation/Project%20Assets/DartPage.PNG)
 
   ### 5. Html Editor Page
-  ![HtmlEditorPage](./documentation/Project%20Assets/htmlPage.PNG)
+  ![HtmlEditorPage](./documentation/Project%20Assets/htmlexecutionc.png)
 
   ### 6. Voice to Text Page
   ![VoiceToTextPage](./documentation/Project%20Assets/Image2TextPage.PNG)
 
-  ### 7. Image to Text Page
-  ![ImageToTextPage](./documentation/Project%20Assets/Voice2TextPage.PNG)
-
-  ### 8. Page not Found Page
-  ![PageNotFoundPage](./documentation/Project%20Assets/PagenotfoundPage.PNG)
 
   ### 9. Login Page
-  ![LoginPage](./documentation/Project%20Assets/LoginPage.PNG)
+  ![LoginPage](./documentation/Project%20Assets/login.PNG)
 
   ### 10. Register Page
-  ![RegisterPage](./documentation/Project%20Assets/RegisterPage.PNG)
+  ![RegisterPage](./documentation/Project%20Assets/registerpagec.png)
+
+  ### 11. About Page
+  ![AboutPage](./documentation/Project Assets/aboutpagec.png)
+
+  ### 12. Contact Page
+  ![ContactPage](./documentation/Project Assets/contactpagec.png)
+
+  ### 13. help Page
+  ![HelpPage](./documentation/Project Assets/helppagec.png)
+
+  ### 14. aichat boat
+  ![Ai Chat](./documentation/Project Assets/aichatboot.png)
+
+  ### 15. forget password page
+  ![forgot password page](./documentation/Project Assets/forgetpassc.png)
+
+  ### LeadBoard Page
+  ![LeadBoard](./documentation/Project Assets/rankingc.png)
 
 
 ### - This Whole Project Solely Belong to **[manoojsajjan](https://manoojsajjan.github.io/manoojsajjan/)**.
