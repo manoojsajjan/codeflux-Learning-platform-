@@ -45,17 +45,11 @@
   ### 2. JavaScript Editor Page
   ![JavaScriptEditorPage](./documentation/Project%20Assets/languageexecutionplatformc.png)
 
-  ### 3. Python Editor Page
-  ![PythonEditorpage](./documentation/Project%20Assets/)
-
-  ### 4. Dart Editor Page
-  ![DartEditorPage](./documentation/Project%20Assets/DartPage.PNG)
-
   ### 5. Html Editor Page
   ![HtmlEditorPage](./documentation/Project%20Assets/htmlexecutionc.png)
 
    ### 9. Login Page
-  ![LoginPage](./documentation/Project%20Assets/login.PNG)
+  ![LoginPage](./documentation/Project%20Assets/loginpagec.png)
 
   ### 10. Register Page
   ![RegisterPage](./documentation/Project%20Assets/registerpagec.png)
