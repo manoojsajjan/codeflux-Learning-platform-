@@ -1,20 +1,6 @@
-# Codo File - Code Edior with extending features.
+# Codo Flux - Code Edior with extending features.
 
- ### **[Live Demo ](https://codofile-85b0c.web.app/)**
-    1. It is Basically a Code Editor Which can Execute Javascript, Python and Dart Code. 
-
-    2 .It have Two Features:
-      a. Image to Text - In this you can upload any image .if the image contains any Text then it will extract that text and show in the browser.
-
-      b. Voice to Text = In this you can speak your words and the text will be printed in the browser.
-    
-    3 Do try this Code Editor andd give your Precious Feedback .(feedback form already available in home page of CodoFile Page ).
-
- ## Preview 
-
- ### 1. *[Frontend Demo](https://codofile-85b0c.web.app/)*
- ### 2. *[Backend Demo](https://codofile-backend.onrender.com/)*
-  
+ 
   ## Requirement
 
     - Internet Connectivity is Required.
@@ -27,7 +13,7 @@
   ## Installation 
     1. Open Command Prompt\ Terminal
 
-    2. git clone https://github.com/faizan619/Codo-File.git
+    2. git clone https://github.com/manoojsajjan/codeflux-learning-platform
 
     3. cd .\Codo-File\
 
@@ -54,7 +40,7 @@
 ## [ A ] Overview of CodoFile Compiler 
   <!-- ![Overview](./images/overview.png) -->
   ### 1. Home Page
-  ![HomePage](./documentation/Project%20Assets/HomePage.PNG)
+  ![HomePage](./documentation/Project%20Assets/HomePng)
 
   ### 2. JavaScript Editor Page
   ![JavaScriptEditorPage](./documentation/Project%20Assets/JavascriptEditorPage.PNG)
@@ -83,16 +69,15 @@
   ### 10. Register Page
   ![RegisterPage](./documentation/Project%20Assets/RegisterPage.PNG)
 
-## [ B ] Contributor
 
-### - This Whole Project Solely Belong to **[Faizan Alam](https://faizan619.github.io/Faizan_Portfolio/)**.
+### - This Whole Project Solely Belong to **[manoojsajjan](https://manoojsajjan.github.io/manoojsajjan/)**.
 
 ## Contact Information
 
  ###  ![Instagram](./documentation/Project%20Assets/icons8-github-20.png) [Github](https://github.com/faizan619)  
- ###  ![Linkedin](./documentation/Project%20Assets/icons8-linkedin-20.png) [Linkedin](https://www.linkedin.com/in/faizan-alam-/)
-### ![Gmail](./documentation/Project%20Assets/icons8-gmail-20.png)  [Gmail](alamf6023@gmail.com)
-### ![instagram](./documentation/Project%20Assets/icons8-instagram-20.png)  [Instagram](https://www.instagram.com/faizan_alam_._/)
+ ###  ![Linkedin](./documentation/Project%20Assets/icons8-linkedin-20.png) [Linkedin](https://www.linkedin.com/in/manoojsajjan-/)
+### ![Gmail](./documentation/Project%20Assets/icons8-gmail-20.png)  [Gmail](manoojsajjan@gmail.com)
+### ![instagram](./documentation/Project%20Assets/icons8-instagram-20.png)  [Instagram](https://www.instagram.com/manoojsajjan._/)
 
 
-### Copyright (C) 2023-2024 **Faizan alam** , *alamf6023@gmail.com*.
+### Copyright (C) 2023-2024 **manoojsajjan** , *manoojsajjan*.
