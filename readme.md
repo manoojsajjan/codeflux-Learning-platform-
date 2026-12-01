@@ -54,33 +54,29 @@
   ### 5. Html Editor Page
   ![HtmlEditorPage](./documentation/Project%20Assets/htmlexecutionc.png)
 
-  ### 6. Voice to Text Page
-  ![VoiceToTextPage](./documentation/Project%20Assets/Image2TextPage.PNG)
-
-
-  ### 9. Login Page
+   ### 9. Login Page
   ![LoginPage](./documentation/Project%20Assets/login.PNG)
 
   ### 10. Register Page
   ![RegisterPage](./documentation/Project%20Assets/registerpagec.png)
 
   ### 11. About Page
-  ![AboutPage](./documentation/Project Assets/aboutpagec.png)
+  ![AboutPage](./documentation/Project%20Assets/aboutpagec.png)
 
   ### 12. Contact Page
-  ![ContactPage](./documentation/Project Assets/contactpagec.png)
+  ![ContactPage](./documentation/Project%20Assets/contactpagec.png)
 
   ### 13. help Page
-  ![HelpPage](./documentation/Project Assets/helppagec.png)
+  ![HelpPage](./documentation/Project%20Assets/helppagec.png)
 
   ### 14. aichat boat
-  ![Ai Chat](./documentation/Project Assets/aichatboot.png)
+  ![Ai Chat](./documentation/Project%20Assets/aichatboot.png)
 
   ### 15. forget password page
-  ![forgot password page](./documentation/Project Assets/forgetpassc.png)
+  ![forgot password page](./documentation/Project%20Assets/forgetpassc.png)
 
   ### LeadBoard Page
-  ![LeadBoard](./documentation/Project Assets/rankingc.png)
+  ![LeadBoard](./documentation/Project%20Assets/rankingc.png)
 
 
 ### - This Whole Project Solely Belong to **[manoojsajjan](https://manoojsajjan.github.io/manoojsajjan/)**.
